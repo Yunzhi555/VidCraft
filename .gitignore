@@ -51,12 +51,14 @@ app.*.map.json
 AGENTS.md
 CLAUDE.md
 
-# Secrets & Keys — niemals ins Repo!
+# Secrets & Keys
 google-services.json
 **/google-services.json
-android/key.properties
-**/*.keystore
 **/*.jks
+
+# 发布签名按维护者要求随仓库保存，保证后续版本签名一致（详见 docs/二次开发说明.md）
+!android/app/key.properties
+!android/app/vidcraft-release.keystore
 
 
 # AdMob / API Keys (werden via local.properties injiziert)

@@ -4,8 +4,5 @@
 GeneratedPluginRegistrant.java
 .cxx/
 
-# Remember to never publicly share your keystore.
-# See https://flutter.dev/to/reference-keystore
-key.properties
-**/*.keystore
+# 发布签名按维护者要求随仓库提交（详见 docs/二次开发说明.md）
 **/*.jks

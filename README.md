@@ -12,7 +12,7 @@
 - 当前版本：`2.5.3+107`（arm64 versionCode `2107`），包名 `com.vidcraft.studio`。
 - 后续版本请查看仓库的 **Releases** 页面或 `apk/` 目录。
 
-> 安装提示：不同签名无法覆盖安装；如手机上装过其他来源的同包名版本，请先卸载旧版。签名密钥不随仓库分发（见说明文档）。
+> 安装提示：不同签名无法覆盖安装；如手机上装过其他来源的同包名版本，请先卸载旧版。签名密钥与配置已随仓库提供（公开仓库，详见 [说明文档](docs/二次开发说明.md)）。
 
 ## 功能亮点
 
@@ -60,7 +60,9 @@ flutter build apk --release --split-per-abi   # 输出 build/app/outputs/flutter
 
 ### Release 签名
 
-`android/app/key.properties` 与 `*.keystore` 已加入 `.gitignore`，仓库不包含签名密钥。未配置 `key.properties` 时构建会自动使用 debug 签名，方便直接编译体验；正式发布请按 [docs/二次开发说明.md](docs/二次开发说明.md) 配置自己的 keystore。
+`android/app/vidcraft-release.keystore` 与 `android/app/key.properties` 已随仓库提交，克隆源码后执行 `flutter build apk --release` 即自动使用同一签名，后续版本可直接覆盖升级，无需额外配置。签名指纹、验证命令与维护说明见 [docs/二次开发说明.md](docs/二次开发说明.md)。
+
+> 注意：本仓库为公开仓库，签名密钥与密码可被任何人读取；如需保护请将仓库改为 Private，或轮换密钥（更换后旧版本无法覆盖升级）。
 
 ## 版本历史
 
