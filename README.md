@@ -6,7 +6,8 @@
 
 ## 下载安装
 
-- **arm64-v8a 安装包（推荐）**：[`apk/VidCraft-v2.5.3-arm64-v8a.apk`](apk/VidCraft-v2.5.3-arm64-v8a.apk)（约 33 MB，已签名 Release 包）
+- **GitHub Releases（推荐）**：[v2.5.3 发布页](https://github.com/Yunzhi555/VidCraft/releases/tag/v2.5.3)（含 APK 附件）
+- **仓库内直接下载**：[`apk/VidCraft-v2.5.3-arm64-v8a.apk`](apk/VidCraft-v2.5.3-arm64-v8a.apk)（约 33 MB，已签名 Release 包）
 - 适用绝大多数 2016 年后的安卓手机（Android 7.0 / API 24 及以上，ARM64 设备）。
 - 当前版本：`2.5.3+107`（arm64 versionCode `2107`），包名 `com.vidcraft.studio`。
 - 后续版本请查看仓库的 **Releases** 页面或 `apk/` 目录。
