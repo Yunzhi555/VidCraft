@@ -1,0 +1,461 @@
+{
+  "@@locale": "de",
+
+  "qualityLabel": "Qualität",
+
+  "quality2160pHigh": "2160p hoch",
+
+  "quality2160pMedium": "2160p mittel",
+
+  "quality2160pLow": "2160p niedrig",
+
+  "quality2160pVeryLow": "2160p sehr niedrig",
+
+  "quality1440pHigh": "1440p hoch",
+
+  "quality1440pMedium": "1440p mittel",
+
+  "quality1440pLow": "1440p niedrig",
+
+  "quality1440pVeryLow": "1440p sehr niedrig",
+
+  "quality1080pHigh": "1080p hoch",
+
+  "quality1080pMedium": "1080p mittel",
+
+  "quality1080pLow": "1080p niedrig",
+
+  "quality1080pVeryLow": "1080p sehr niedrig",
+
+  "quality720pHigh": "720p hoch",
+
+  "quality720pMedium": "720p mittel",
+
+  "quality720pLow": "720p niedrig",
+
+  "quality720pVeryLow": "720p sehr niedrig",
+
+  "quality480pHigh": "480p hoch",
+
+  "quality480pMedium": "480p mittel",
+
+  "quality480pLow": "480p niedrig",
+
+  "quality480pVeryLow": "480p sehr niedrig",
+
+  "quality360pHigh": "360p hoch",
+
+  "quality360pMedium": "360p mittel",
+
+  "quality360pLow": "360p niedrig",
+
+  "quality360pVeryLow": "360p sehr niedrig",
+
+  "mute": "Stummschalten",
+
+  "ok": "OK",
+
+  "selectVideo": "Video auswählen",
+
+  "videoLoading": "Video wird geladen…",
+
+  "modeNormal": "Normal",
+
+  "modeExpert": "Expert",
+
+  "invalidVideoFile": "Bitte eine gültige Videodatei auswählen.",
+
+  "sharedVideoReadError": "Das geteilte Video konnte nicht gelesen werden. Öffne es in der App über „{button}“.",
+  "fileLoadError": "Das Video konnte nicht gelesen werden. Kopiere es in den internen Speicher und versuche es erneut.",
+  "errorDetails": "Details",
+
+  "previewNotAvailable": "Vorschau nicht verfügbar. Das Video kann trotzdem konvertiert werden.",
+
+  "previewNotAvailableLabel": "Vorschau nicht verfügbar\n(Auflösung zu hoch für dieses Gerät)",
+
+  "noVideoLoaded": "Bitte zuerst ein Video laden.",
+
+  "cancelConversionTitle": "Konvertierung abbrechen?",
+
+  "cancelConversionContent": "Die bisherige Verarbeitung geht verloren.",
+
+  "continueConversion": "Weiter",
+
+  "cancel": "Abbrechen",
+
+  "discardVideoTitle": "Video verwerfen?",
+
+  "discardVideoContent": "Das konvertierte Video wird gelöscht und nicht gespeichert.",
+
+  "keep": "Behalten",
+
+  "discard": "Verwerfen",
+
+  "save": "Speichern",
+
+  "saveVideoDialogTitle": "Video speichern",
+
+  "savedSuccess": "Gespeichert!",
+
+  "open": "Öffnen",
+
+  "openGallery": "Galerie öffnen",
+
+  "openVideo": "Video öffnen",
+
+  "autoSaveTitle": "Videos automatisch in der Galerie speichern",
+
+  "autoSaveSubtitle": "Videos werden nach der Konvertierung automatisch gespeichert.",
+
+  "videoCodecTitle": "Video-Codec",
+
+  "videoCodecSubtitle": "Video-Codec für Konvertierungen im normalen Modus",
+
+  "videoCodecInfoTitle": "H.264, H.265/HEVC oder AV1?",
+
+  "videoCodecInfoContent": "H.264 bietet die beste Kompatibilität und wird meist schneller konvertiert.\n\nH.265/HEVC kann bei vergleichbarer Bildqualität kleinere Dateien erzeugen, benötigt aber länger. Ältere Geräte oder Apps können das Ergebnis möglicherweise nicht abspielen.\n\nAV1 ist ein moderner Codec für kleine Dateien. Ältere Geräte und Apps können das Ergebnis oft nicht abspielen.\n\nAlle Encoder sind in der App enthalten und unabhängig von den auf dem Gerät installierten Codecs.",
+
+  "saveError": "Fehler beim Speichern. Möglicherweise nicht genug Speicherplatz.",
+
+  "saveErrorOutOfMemory": "Nicht genug Arbeitsspeicher zum Speichern. Versuche es mit einem kürzeren Clip oder niedrigerer Qualität.",
+
+  "conversionDone": "Fertig!",
+
+  "conversionProgress": "Konvertierung: {percent}%",
+
+  "conversionFailed": "Konvertierung fehlgeschlagen: {error}",
+
+  "settingsTitle": "Einstellungen",
+
+  "licensesTitle": "Lizenzen",
+
+  "licensesSubtitle": "Open-Source-Lizenzen dieser App",
+
+  "gplLicenseTitle": "GPL-3.0 Lizenztext",
+
+  "sourceCodeTitle": "Quellcode (GitHub)",
+
+  "privacyPolicyTitle": "Datenschutzerklärung",
+
+  "adConsentTitle": "Datenschutz-Einstellungen",
+
+  "imprintTitle": "Impressum",
+
+  "linkOpenError": "Link konnte nicht geöffnet werden.",
+
+  "muteTooltip": "Stummschalten erklärt",
+
+  "muteInfoContent": "Entfernt den Ton vollständig aus dem konvertierten Video.\n\nNützlich z.B. um Hintergrundgeräusche zu entfernen oder die Dateigröße zu reduzieren.",
+
+  "estimatedSize": "Geschätzte Größe: {size} MB",
+
+  "convertButton": "Konvertieren",
+
+  "encodingModeLabel": "Encoding-Modus",
+
+  "encodingModeCrf": "Qualität (CRF)",
+
+  "encodingModeBitrate": "Bitrate",
+
+  "crfLabel": "Videoqualität (CRF)",
+
+  "crfInfoTitle": "CRF — Videoqualität",
+
+  "crfInfoContent": "18 → visuell nahezu verlustfrei\n23 → Standard (gute Balance)\n28 → sichtbare Qualitätseinbußen\n51 → niedrigste Qualität\n\nEmpfehlung: 18–28\n\nH.265: 28 ergibt deutlich kleinere Dateien bei etwas geringerer Qualität als H.264 mit 23.",
+  "crfInfoContentWideScale": "25 → visuell nahezu verlustfrei\n30 → Standard (gute Balance)\n38 → sichtbare Qualitätseinbußen\n63 → niedrigste Qualität\n\nEmpfehlung: 25–38\n\nVP9 und AV1 nutzen eine 0–63-Skala: Derselbe Wert entspricht einer anderen Qualität als bei H.264/H.265.",
+
+  "targetBitrateLabel": "Ziel-Bitrate",
+
+  "targetBitrateInfoTitle": "Ziel-Bitrate",
+
+  "targetBitrateInfoContent": "500 kbps–2 Mbps → starke Kompression, für Messenger\n4–8 Mbps → normale/gute Qualität bei 1080p\n12 Mbps → hohe Qualität bei 1080p / niedrige Qualität bei 4K\n20 Mbps → 4K-Streaming-Qualität\n\nEigener Wert: über das Stiftsymbol (500–100000 kbps)\n\nIm Gegensatz zu CRF kann die Qualität je nach Szene variieren. Für bessere Ergebnisse bei gleicher Dateigröße CRF verwenden.",
+  "targetBitrateWideScaleHint": "VP9 und AV1 erreichen dieselbe Qualität mit etwa der Hälfte dieser Bitraten.",
+
+  "resolutionLabel": "Auflösung",
+
+  "resolutionInfoTitle": "Gängige Auflösungen",
+
+  "resolutionInfoContent": "3840 × 2160 — 4K UHD\n2560 × 1440 — 2K QHD\n1920 × 1080 — Full HD\n1280 ×  720 — HD\n 854 ×  480 — 480p\n 640 ×  360 — 360p\n 426 ×  240 — 240p\n\nTipp: Ein Feld leer lassen = das andere wird proportional berechnet.",
+
+  "widthLabel": "Breite",
+
+  "heightLabel": "Höhe",
+
+  "emptyEqualsOriginal": "Leer = Original",
+
+  "fpsLabel": "FPS",
+
+  "fpsInfoTitle": "Frames pro Sekunde",
+
+  "fpsInfoContent": "Orig  → FPS des Quellvideos beibehalten\n24    → Kino-Standard\n25    → PAL/TV-Standard (Europa)\n30    → NTSC/TV, Social Media\n60    → Flüssig, Gaming, Sport",
+
+  "audioBitrateLabel": "Audio-Bitrate",
+
+  "silent": "Stumm",
+
+  "audioBitrateInfoContent": "Stumm    → kein Audio\n64 kbps  → Sprache, Podcasts\n96 kbps  → gute Sprachqualität\n128 kbps → Standard-Musik\n192 kbps → hohe Audioqualität\n320 kbps → maximale MP3-Qualität",
+
+  "audioCodecLabel": "Audio-Codec",
+
+  "expertVideoCodecInfoContent": "H.264 → beste Kompatibilität und meist schnellere Kodierung\nH.265 → kleinere Dateien bei vergleichbarer Qualität, langsamere Kodierung\nVP9 → effizienter offener Codec für WebM und MKV, langsamere Softwarekodierung\nAV1 → moderner Codec für kleine Dateien, ausschließlich Softwarekodierung\nXvid → älterer MPEG-4-Codec für AVI und ältere Wiedergabegeräte\n\nDie verfügbaren Ausgabeformate richten sich nach dem gewählten Video- und Audio-Codec.",
+
+  "xvidLegacyLabel": "Xvid (Legacy)",
+  "av1SlowHint": "AV1 wird ausschließlich per Software kodiert und ist deutlich langsamer als H.264/H.265.",
+  "av1HighResHint": "Oberhalb von 720p lohnt es sich, vorher herunterzuskalieren.",
+
+  "audioCodecInfoContent": "AAC → Standard für MP4, beste Kompatibilität\nMP3 → weit verbreiteter Legacy-Codec\nOpus → modern und effizient, ideal für WebM und MKV\nAC3 → Dolby Digital, nur bei Surround-Quellen (≥ 3 Kanäle) verfügbar\nVorbis → offener Codec für WebM und MKV\n\nNicht kompatible Output-Formate werden automatisch deaktiviert.",
+
+  "audioTrackLabel": "Tonspur",
+  "audioTrackAll": "Alle Tonspuren",
+  "audioTrackDefault": "Standardspur",
+  "audioTrackInfoContent": "Manche Videos enthalten mehrere Tonspuren, zum Beispiel in verschiedenen Sprachen. Wähle, welche übernommen wird.\n\nWenn du alle Tonspuren übernimmst, wird die Datei größer. Umschalten lassen sie sich nur in Playern, die das unterstützen.\n\nDie Vorschau spielt eventuell eine andere Tonspur ab.",
+  "audioChannelsLabel": "Audiokanäle",
+
+  "audioChannelsInfoContent": "Original → Kanal-Layout der Quelle beibehalten\nStereo → 2.0 (Downmix falls nötig)\nMono → 1 Kanal (kleinste Datei)\n5.1 → 6-Kanal Surround (nur bei Surround-Quellen)\n\nDownmixing (z. B. 5.1 → Stereo) wird unterstützt. Upmixing wird nicht angeboten.",
+
+  "audioChannelOriginal": "Original",
+  "audioChannelStereo": "Stereo",
+  "audioChannelMono": "Mono",
+
+  "outputFormatLabel": "Output-Format",
+
+  "outputFormatInfoContent": "MP4 → universell, beste Kompatibilität\nMKV → flexibler Container für alle angebotenen Codecs\nMOV → Apple-/QuickTime-Workflows\nAVI → Legacy-Format mit Xvid\nMPEG-TS → Transportstrom für TV und Streaming\nWebM → modernes Webformat mit VP9 und Opus oder Vorbis\n\nNicht kompatible Formate werden gedimmt dargestellt. Bei der Auswahl werden der Standard-Video-Codec und, falls nötig, ein passender Audio-Codec automatisch eingestellt.",
+
+  "compatibleFormatsHint": "{videoCodec} + {audioCodec} wird unterstützt von: {formats}",
+
+  "outputFormatAdjusted": "Output-Format wurde auf {format} geändert.",
+
+  "orig": "Orig",
+
+  "resolutionExplainTitle": "Was bedeuten die Auflösungen?",
+
+  "resolutionExplainContent": "360p  (640×360)   → sehr kleine Datei,\nz.B. für WhatsApp\n\n480p  (854×480)   → Standard Definition (SD)\n\n720p  (1280×720)  → HD, gut für mobile Geräte\n\n1080p (1920×1080) → Full HD, Standard für\n                          YouTube & TV\n\nHoch/Mittel/Niedrig beschreibt die Qualität bei gleicher Auflösung — höher = größere Datei.",
+
+  "resolutionTooltip": "Auflösungen erklärt",
+
+  "trimArea": "Trim-Bereich",
+
+  "trimStartLabel": "Anfang: {time}",
+
+  "trimEndLabel": "Ende: {time}",
+
+  "trimStartHere": "Anfang hier",
+
+  "trimEndHere": "Ende hier",
+
+  "trimNudgeEarlier": "0,1 s früher",
+
+  "trimNudgeLater": "0,1 s später",
+
+  "adLoading": "Werbung wird geladen…",
+
+  "convertedPrefix": "konvertiert_",
+
+  "removeAdsTitle": "Werbung entfernen",
+
+  "removeAdsSubtitle": "Einmaliger Kauf – {price}",
+
+  "removeAdsActiveTitle": "Werbefrei ✓",
+
+  "removeAdsActiveSubtitle": "Danke für deine Unterstützung!",
+
+  "restorePurchasesTitle": "Kauf wiederherstellen",
+
+  "purchaseButton": "Kaufen",
+
+  "purchaseError": "Kauf fehlgeschlagen. Bitte erneut versuchen.",
+
+  "purchaseSuccess": "Danke! Werbung wurde deaktiviert.",
+
+  "appName": "Video Konverter",
+
+  "audioOnly": "Nur Audio",
+
+  "audioOnlyTooltip": "Nur Audio erklärt",
+
+  "audioOnlyInfoContent": "Extrahiert nur die Audiospur aus dem Video – kein Bild.\n\nNormal-Modus: MP3 mit 192 kbps.\nExpert-Modus: Codec und Bitrate aus den Audio-Einstellungen.\n\nNützlich um z.B. Musik oder Podcasts aus Videos zu speichern.",
+
+  "aspectLocked": "Seitenverhältnis gesperrt",
+
+  "aspectUnlocked": "Seitenverhältnis frei",
+
+  "cpuWarningTitle": "Große Datei",
+
+  "cpuWarningContent": "Dieses Video ist länger als 5 Minuten. Auf älteren Geräten kann die Konvertierung zu hoher Prozessorauslastung führen – das ist normal.\n\nDu kannst das Handy einfach daneben legen, die App läuft im Hintergrund weiter.",
+
+  "cpuWarningCheckbox": "Nicht mehr anzeigen",
+
+  "storageWarningTitle": "Nicht genug Speicherplatz",
+
+  "storageWarningContent": "Dein Gerät hat nur noch {available} MB frei. Für die Konvertierung werden ca. {required} MB benötigt. Bitte gib zuerst Speicher frei.",
+
+  "feedbackTitle": "Feedback & Support",
+
+  "feedbackSubtitle": "Bugs, Verbesserungen oder Feedback senden",
+
+  "feedbackCategoryLabel": "Kategorie",
+
+  "feedbackCategoryBug": "Bug melden",
+
+  "feedbackCategoryFeature": "Verbesserungsvorschlag",
+
+  "feedbackCategoryFeedback": "Allgemeines Feedback",
+
+  "feedbackMessageHint": "Beschreibe dein Anliegen…",
+
+  "feedbackSendButton": "Senden",
+
+  "notificationPermissionTitle": "Hintergrundkonvertierung",
+
+  "notificationPermissionContent": "Erlaube Benachrichtigungen, damit die Konvertierung weiterlaufen kann, während du andere Apps nutzt. Ohne diese Berechtigung muss die App geöffnet bleiben.",
+
+  "notificationPermissionNotNow": "Nicht jetzt",
+
+  "notificationPermissionAllow": "Erlauben",
+
+  "notificationPermissionDenied": "Aktiviere Benachrichtigungen in den Einstellungen für die Hintergrundkonvertierung.",
+
+  "notificationPermissionOpenSettings": "Einstellungen",
+
+  "backButton": "Zurück",
+
+  "appSettingsTitle": "App-Einstellungen",
+
+  "appSettingsSubtitle": "Autospeichern & Datenschutz",
+
+  "openSourceTitle": "Open Source",
+
+  "openSourceSubtitle": "Lizenzen & Quellcode",
+
+  "openSourceLicensesTitle": "Open Source Lizenzen",
+
+  "legalSectionTitle": "Rechtliches",
+
+  "proSectionTitle": "Pro",
+
+  "rateAppTitle": "App bewerten",
+
+  "proHintTitle": "Werbefrei nutzen",
+
+  "proHintBody": "Entferne Werbung dauerhaft mit einem einmaligen Kauf. Vielen Dank für deine Unterstützung.",
+
+  "proHintLater": "Später",
+
+  "restoreError": "Käufe konnten nicht wiederhergestellt werden. Der Play Store ist gerade nicht erreichbar – bitte erneut versuchen.",
+
+  "restoreNoPurchases": "Keine früheren Käufe gefunden.",
+
+  "hdrCodecSwitched": "HDR-Video erkannt — für dieses Video wird H.265 verwendet, damit die Farben erhalten bleiben.",
+
+  "themeTitle": "Darstellung",
+
+  "themeSubtitle": "Systemeinstellung oder helles/dunkles Design",
+
+  "themeSystem": "System",
+
+  "themeLight": "Hell",
+
+  "themeDark": "Dunkel",
+
+  "targetBitrateEditTooltip": "Bitrate eingeben",
+
+  "targetBitrateRangeHint": "Erlaubter Bereich: {range}",
+
+  "hwEncoderTitle": "Hardware-Encoder (schnell)",
+  "hwEncoderSubtitle": "Deutlich schneller, braucht für die gleiche Qualität aber etwa die doppelte Bitrate. Nur im Bitrate-Modus.",
+  "hwEncoderHdrHint": "HDR-Video — wird mit dem Software-Encoder konvertiert, damit HDR erhalten bleibt.",
+  "hwEncoderFallback": "Hardware-Encoder fehlgeschlagen — es wird mit dem Software-Encoder konvertiert.",
+  "hwEncoderContainerHint": "{format} unterstützt der Hardware-Encoder nicht — dieses Format wird mit dem Software-Encoder konvertiert.",
+  "hwEncoderDisabledForCrf": "Hardware-Encoder ausgeschaltet — er unterstützt nur den Bitrate-Modus.",
+
+  "resolutionPresetLabel": "Vorgabe",
+  "resolutionOriginal": "Original",
+  "resolutionCustom": "Benutzerdefiniert",
+
+  "aspectRatioLabel": "Seitenverhältnis",
+  "aspectOriginal": "Original",
+  "aspectCustom": "Benutzerdefiniert",
+  "fitModeLabel": "Anpassung",
+  "fitPad": "Balken",
+  "fitCrop": "Zuschneiden",
+  "fitStretch": "Strecken",
+  "fitModeInfoContent": "Das Ziel hat ein anderes Seitenverhältnis als das Video.\n\nBalken → das ganze Bild bleibt sichtbar, schwarze Balken füllen den Rest\nZuschneiden → die Bildmitte bleibt sichtbar, die Ränder fallen weg\nStrecken → das Bild wird verzerrt, bis es den Rahmen füllt",
+
+  "deleteOriginal": "Original löschen",
+  "originalTrashed": "Original in den Papierkorb verschoben — dort lässt es sich wiederherstellen.",
+  "originalTrashFailed": "Das Original konnte nicht gelöscht werden.",
+  "burnInSubtitlesLabel": "Untertitel hinzufügen",
+  "burnInSubtitlesInfoContent": "Fest: Die Untertitel werden ins Videobild gezeichnet. Sie sind in jedem Player sichtbar und lassen sich später nicht mehr ausschalten. Bei Videos, die in HDR bleiben, können sie sehr hell wirken.\n\nZuschaltbar: Die Untertitel werden als eigene Spur hinzugefügt, die sich im Player ein- und ausschalten lässt. Nicht jeder Player zeigt sie an, und beim Teilen des Videos gehen sie oft verloren. Nicht verfügbar für AVI und MPEG-TS.\n\nUnterstützt SRT- und ASS-Dateien. ASS-Formatierungen und -Positionen bleiben bei „Fest“ und in MKV-Dateien vollständig erhalten. Andere Formate behalten nur einen Teil der Formatierung und keine Positionen.",
+  "burnInSubtitlesSelect": "SRT- oder ASS-Datei auswählen",
+  "burnInSubtitlesRemove": "Untertiteldatei entfernen",
+  "burnInSubtitlesUnsupported": "Bitte eine .srt- oder .ass-Datei auswählen.",
+  "burnInSubtitlesInvalid": "Diese Untertiteldatei ist nicht lesbar oder enthält keine gültigen Untertitel.",
+  "burnInSubtitlesMissing": "Die Untertiteldatei ist nicht mehr verfügbar. Bitte erneut auswählen.",
+  "subtitleModeBurnIn": "Fest",
+  "subtitleModeTrack": "Zuschaltbar",
+  "subtitleTrackEmpty": "Im gewählten Ausschnitt des Videos gibt es keine Untertitel.",
+  "sharedVideoBusy": "Bitte schließe zuerst die aktuelle Konvertierung ab und teile das Video dann erneut.",
+  "subtitleTextSizeLabel": "Textgröße",
+  "subtitleTextSizeSmall": "Klein",
+  "subtitleTextSizeMedium": "Mittel",
+  "subtitleTextSizeLarge": "Groß",
+  "subtitlePositionLabel": "Position",
+  "subtitlePositionBottom": "Unten",
+  "subtitlePositionTop": "Oben",
+  "subtitleBackgroundTitle": "Grauer Hintergrund",
+  "batchSummary": "{count} Videos · {duration}",
+  "batchOnlySingleHint": "Kürzen und Untertitel gibt es nur bei einem einzelnen Video.",
+  "batchUnreadable": "Einige Videos ließen sich nicht lesen und fehlen ({count}).",
+  "batchTruncated": "Nur die ersten {max} Videos wurden übernommen.",
+  "batchRemoveVideo": "Entfernen",
+  "batchAudioFolderTitle": "Audiodateien speichern",
+  "batchAudioFolderContent": "Wähle einen Ordner für die Audiodateien. Alle Dateien dieses Durchgangs werden dort gespeichert.",
+  "batchChooseFolder": "Ordner wählen",
+  "batchProgressTitle": "Video {current} von {total}",
+  "batchSkipVideo": "Video überspringen",
+  "batchCancelContent": "Bereits fertige Videos bleiben gespeichert.",
+  "batchStatusWaiting": "Wartet",
+  "batchStatusSaved": "Gespeichert",
+  "batchStatusFailed": "Fehlgeschlagen",
+  "batchStatusSkipped": "Übersprungen",
+  "batchResult": "{saved} von {total} gespeichert",
+  "batchDeleteOriginals": "Originale löschen",
+  "batchOriginalsTrashed": "Originale in den Papierkorb verschoben — dort lassen sie sich wiederherstellen.",
+  "batchStatusNoAudio": "Kein Ton",
+  "noAudioTrack": "Dieses Video hat keine Tonspur.",
+  "batchNoAudioTracks": "Keines dieser Videos hat eine Tonspur.",
+  "welcomeTitle": "Willkommen beim Video Konverter",
+  "welcomeIntro": "Tippe auf „{selectButton}“, wähle eine Qualität und dann „{convertButton}“. Alles läuft direkt auf deinem Handy, deine Videos werden nirgendwo hochgeladen.",
+  "welcomeDiscover": "Entdecke weitere Möglichkeiten",
+  "welcomeBatchTitle": "Mehrere Videos auf einmal",
+  "welcomeBatchDescription": "Markiere in der Auswahl mehrere Videos. Sie werden nacheinander mit denselben Einstellungen konvertiert.",
+  "welcomeShareTitle": "Direkt aus der Galerie",
+  "welcomeShareDescription": "Tippe in der Galerie bei einem Video auf „Teilen“ und wähle „Video Konverter“.",
+  "welcomeExpertTitle": "Expert-Modus",
+  "welcomeExpertDescription": "Bestimme Codec, Format, Auflösung und Bitrate selbst und füge Untertitel hinzu.",
+  "welcomeOutro": "Viel Spaß beim Konvertieren!",
+  "welcomeStart": "Los geht's",
+  "presetLabel": "Voreinstellung",
+  "presetDefault": "Standard",
+  "presetModified": "Voreinstellung (geändert)",
+  "presetNew": "Neue Voreinstellung",
+  "presetSave": "Voreinstellung speichern",
+  "presetName": "Name",
+  "presetSaveHint": "Untertiteldatei und Trim-Bereich werden nicht gespeichert.",
+  "presetNameTaken": "Dieser Name ist schon vergeben.",
+  "presetOverwriteContent": "„{name}“ gibt es schon. Überschreiben?",
+  "presetOverwrite": "Überschreiben",
+  "presetRename": "Voreinstellung umbenennen",
+  "presetDelete": "Voreinstellung löschen",
+  "presetDeleteContent": "Voreinstellung „{name}“ löschen?",
+  "presetSaved": "Voreinstellung „{name}“ gespeichert.",
+  "normalSubtitlesInfoContent": "Die Untertitel werden fest ins Bild gezeichnet. Sie sind in jedem Player sichtbar und lassen sich später nicht mehr ausschalten.\n\nUnterstützt SRT- und ASS-Dateien. Textgröße, Position und zuschaltbare Untertitel gibt es im Expert-Modus.",
+  "streamCopyLabel": "Original (kopieren)",
+  "streamCopyInfoContent": "Original (kopieren) übernimmt die Spur, ohne sie neu zu kodieren. Das geht sehr schnell und ohne Qualitätsverlust, die Datei wird aber auch nicht kleiner. Formate, die den Codec nicht aufnehmen können, sind gesperrt.",
+  "streamCopyVideoUse": "Praktisch, wenn nur der Ton konvertiert werden und das Bild unverändert bleiben soll.",
+  "streamCopyAudioUse": "Empfohlen, wenn nur das Video konvertiert werden und der Ton unverändert bleiben soll.",
+  "streamCopyVideoHint": "Das Video wird unverändert kopiert. Qualität, Auflösung und Bildrate bleiben wie im Original.",
+  "streamCopyStartHint": "Ein kopiertes Video kann nur an einem Keyframe beginnen. Es startet bei {time}.",
+  "streamCopySubtitlesHint": "{format} kann beim Kopieren des Videos keine Untertitel aufnehmen. Wähle ein anderes Format oder entferne die Untertitel.",
+  "streamCopyBatchHint": "Videos, die sich nicht kopieren lassen und neu kodiert werden: {count}"
+}

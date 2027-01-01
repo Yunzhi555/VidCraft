@@ -1,0 +1,137 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- 用于打开开源协议链接等外部网页 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 完成提醒震动反馈 -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- ForegroundService für Hintergrund-Konvertierung -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!-- mediaProcessing-Type für Encoding (Android 15+, ersetzt dataSync ohne 6h-Limit) -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING"
+        android:minSdkVersion="35" />
+    <!-- Notification-Permission (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Video-Auswahl läuft über den System-Picker; kein breiter Medienzugriff nötig. -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"
+        tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"
+        tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"
+        tools:node="remove" />
+    <!-- Galerie-Schreibzugriff für Android 7–9 (API 24–28); ab API 29 nicht mehr nötig -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <application
+        android:label="@string/app_name"
+        android:name=".SimpleVideoConverterApplication"
+        android:icon="@mipmap/ic_launcher"
+        android:largeHeap="true"
+        android:allowBackup="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules">
+        <!-- MainActivity ist der Launcher. singleTop + leere taskAffinity sorgen dafür,
+             dass ein erneuter Launch dieselbe Instanz nach vorn bringt, statt eine
+             zweite (Engine-Attach-)Instanz zu erzeugen. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize"
+            android:saveEnabled="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <!-- Die App hat keine Deep Links. Ohne das schickt Flutter die
+                 content://-URI von ShareVideoActivity bei laufender App als
+                 Route an den Navigator (onNewIntent → pushRouteInformation),
+                 MaterialApp kennt sie nicht → Null-Check in _onUnknownRoute
+                 (Crashlytics). Das geteilte Video läuft über sharedVideoChannel. -->
+            <meta-data
+              android:name="flutter_deeplinking_enabled"
+              android:value="false"
+              />
+        </activity>
+        <!-- Eintrag im Teilen-Menü für einzelne Videos, siehe ShareVideoActivity. -->
+        <activity
+            android:name=".ShareVideoActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+
+        <!-- AdMob App-ID (Pflicht, sonst App-Crash beim Start) — Wert kommt aus local.properties -->
+
+        <!-- Consent-Mode-Defaults: alle vier Signale zunächst 'denied', bis der
+             UMP-Consent ausgewertet ist. ConsentModeHelper aktualisiert sie zur
+             Laufzeit aus den IAB-TCF-Daten. -->
+
+        <!-- Collection erst nach Zustimmung (bzw. in Nicht-Dialog-Ländern)
+             einschalten — ConsentModeHelper übernimmt das zur Laufzeit. -->
+
+        <!-- ForegroundService für Hintergrund-Konvertierung -->
+        <service
+            android:name=".ConversionService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync|mediaProcessing"
+            android:stopWithTask="false" />
+
+        <!-- FileProvider für OpenFilex (Cache-Dateien an externe Apps weitergeben) -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileProvider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- Für OpenFilex: Video-Apps finden (Android 11+) -->
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:mimeType="video/*"/>
+        </intent>
+        <!-- Für url_launcher: https-Links im Browser öffnen (Android 11+) -->
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+    </queries>
+</manifest>
